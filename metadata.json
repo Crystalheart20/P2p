@@ -1,0 +1,8 @@
+{
+  "name": "Remix: P2P Crypto-Fiat Escrow",
+  "description": "A secure, peer-to-peer cryptocurrency to fiat exchange featuring built-in simulated escrow protection, automated identity verification, live offer book, active chat, and dispute management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
